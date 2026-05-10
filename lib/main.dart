@@ -1,4 +1,4 @@
-import 'widget/expanded_flexible_widget.dart';
+import 'package:flutter_app/screen/detail_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -11,14 +11,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-
+      title: 'Wisata Bandung',
       /// Kamu bisa ganti widget-nya sesuai keinginan.
       // home: const RainbowWidget(),
-      home: const ExpandedFlexibleWidget(),
+      home: const DetailScreen(),
     );
   }
 }
